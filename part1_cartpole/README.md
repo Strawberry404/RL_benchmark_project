@@ -21,7 +21,13 @@ About 10 steps is worse than pushing at random, which lasts about 20. My guess i
 and kept pushing the same way, so it stopped exploring. I haven't checked that yet.
 
 <!-- RESULTS:START -->
-_Run `python summarize.py` to fill this table._
+| Method | Seed 0 | Seed 1 | Seed 2 | Seed 3 | Seed 4 |
+|---|---|---|---|---|---|
+| PPO, lr=0.0003 | 500 (123k) | 500 (123k) | 500 (123k) | 500 (123k) | 500 (123k) |
+| Policy gradient, lr=0.01 | 9 (19k) | 9 (5k) | 9 (5k) | 131 (116k) | 9 (5k) |
+| Policy gradient, lr=0.001 | 125 (84k) | 482 (138k) | 448 (132k) | 500 (125k) | 381 (114k) |
+
+Mean episode length over the last 10% of training (500 is the maximum). In brackets: how many environment steps the run played.
 <!-- RESULTS:END -->
 
 ## The task
