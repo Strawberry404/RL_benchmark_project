@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Model checkpoints
+*.pt
+*.pth
+
+# MuJoCo log
+MUJOCO_LOG.TXT
+
+# Editors and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
