@@ -1,4 +1,5 @@
 torch
 gymnasium
 numpy
+pyvirtualdisplay
 matplotlib
