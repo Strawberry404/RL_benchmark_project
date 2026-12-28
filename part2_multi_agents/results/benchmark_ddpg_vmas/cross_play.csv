@@ -1,0 +1,13 @@
+config,obstacles,seed,chasers,prey,catches
+4v1,2,0,iddpg,iddpg,3.2299999237060546
+4v1,2,0,iddpg,maddpg,34.9
+4v1,2,0,maddpg,iddpg,2.3
+4v1,2,0,maddpg,maddpg,0.16999999284744263
+8v2,4,0,iddpg,iddpg,51.55999755859375
+8v2,4,0,iddpg,maddpg,15.230000305175782
+8v2,4,0,maddpg,iddpg,34.86000061035156
+8v2,4,0,maddpg,maddpg,19.559999084472658
+16v4,8,0,iddpg,iddpg,19.86999969482422
+16v4,8,0,iddpg,maddpg,21.65
+16v4,8,0,maddpg,iddpg,121.44000244140625
+16v4,8,0,maddpg,maddpg,286.589990234375
